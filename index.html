@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecobuy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Sacramento&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon.jpg">
+</head>
+
+<body>
+  <main>
+    <div class="navbar">
+      <div class="components">
+        <h1>Ecobuy</h1>
+        <input type="text" placeholder="        Search">
+        <h1 class="icon">&#9776</h1>
+      </div>
+
+      <div class="nav">
+        <div class="icon1">
+          &#9747
+        </div>
+        <h1 onclick="goToSection()">Home</h1>
+        <h1 onclick="goToSection1()">Brands</h1>
+        <h1 onclick="goToSection2()">Categories</h1>
+        <h1>Deals</h1>
+        <h1 onclick="goToSection3()">About</h1>
+        <h1 onclick="goToSection4()">Contact-Us</h1>
+      </div>
+    </div>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h2>Shop Sustainably, Live Colourfully</h2>
+          <p>Discover eco-friendly, cruelty-free, and sustainable products that make you and the planet happy.</p>
+          <button onclick="scrollToBrands()" onclick="goToSection1()">Explore Now</button>
+        </div>
+        <div class="hero-image">
+          <img src="https://img.freepik.com/free-vector/eco-shopping-bags-concept-illustration_114360-9787.jpg"
+            alt="Eco shopping illustration">
+
+          <!-- <a>4.6 out of 5 stars based on 30043 reviews</a> -->
+        </div>
+
+      </div>
+
+      <h5>4.6 ⭐⭐⭐⭐⭐ 4.6 out of 5 stars based on 30051 reviews</h5>
+    </section>
+
+    <!-- <div class="page2">
+            <h1>EXPLORE..</h1>
+        </div> -->
+
+    <section id="brands" class="brands">
+      <h1> Featured Brands</h1>
+      <div class="brand-list">
+
+        <div class="brand-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" />
+          <a href="https://www.amazon.in/s?k=eco+friendly+products" target="_blank">Shop on Amazon</a>
+        </div>
+
+        <div class="brand-card">
+          <img src="https://images.mamaearth.in/wysiwyg/mamaearth-logo.png?format=auto&fit=scale" alt="Mamaearth Logo"
+            width="180">
+          <img src="https://st-images.honasa.in/1920_X512_49a294a88d.jpg?format=auto&width=&quality="
+            alt="Mamaearth image">
+          <a href="https://mamaearth.in/" target="_blank">Shop on Mamaearth</a>
+        </div>
+
+        <div class="brand-card">
+          <img
+            src="https://ecoroots.us/cdn/shop/files/EcoRoots_100x200_63aea2c5-2544-416c-a6f1-df27e9018d9e.png?v=1614339831"
+            alt="EcoRoots" />
+          <a href="https://ecoroots.us/" target="_blank">Shop on EcoRoots</a>
+        </div>
+
+        <div class="brand-card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" />
+          <a href="https://www.amazon.in/s?k=eco+friendly+products" target="_blank">Shop on Amazon</a>
+        </div>
+
+
+      </div>
+    </section>
+
+    <section id="categories" class="categories">
+      <h2>Eco Categories</h2>
+
+      <div class="category-list">
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/spa-soap-bathroom-products_144627-38234.jpg"
+            alt="Bathing Essentials">
+          <h3>Bathing Essentials</h3>
+          <p>Natural soaps, bamboo brushes, loofahs, and shampoo bars.</p>
+        </div>
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/various-organic-skincare-products_23-2148725864.jpg"
+            alt="Skincare">
+          <h3>Skincare</h3>
+          <p>Organic creams, facewash, and moisturizers made from nature.</p>
+        </div>
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/natural-cleaning-products-assortment_23-2148882239.jpg"
+            alt="Home Cleaning">
+          <h3>Home Cleaning</h3>
+          <p>Eco-safe cleaners, compostable cloths, and wooden brushes.</p>
+        </div>
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/metal-drinking-straws-cotton-bag_53876-146733.jpg"
+            alt="Reusable Products">
+          <h3>Reusable Products</h3>
+          <p>Metal straws, cloth bags, and refillable bottles.</p>
+        </div>
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/eco-friendly-kitchen-tools-set_144627-33786.jpg"
+            alt="Kitchen Essentials">
+          <h3>Kitchen Essentials</h3>
+          <p>Wooden spoons, reusable wraps, and biodegradable utensils.</p>
+        </div>
+
+        <div class="category-card">
+          <img src="https://img.freepik.com/free-photo/recycled-paper-notebooks-office-supplies_53876-142064.jpg"
+            alt="Office Supplies">
+          <h3>Office Supplies</h3>
+          <p>Eco stationery, recycled paper, and green desk setups.</p>
+        </div>
+      </div>
+
+
+
+    </section>
+
+
+    <div class="about-us" id="about-us">
+      <h1>About-Us</h1>
+      <p>EcoBuy helps you find eco-friendly and sustainable stores all in one place. <br> We support a greener planet
+        through simple shopping choices . </p>
+
+      <div class="developers">
+        <div class="dev" id="pika">pikachu</div>
+        <div class="dev" id="dora">dora</div>
+        <div class="dev" id="shin">shinchen</div>
+        <div class="dev" id="nobita">nobita</div>
+        <div class="dev" id="yoyo">yo-yo</div>
+      </div>
+      <div id="main">
+        <div class="moving-text">
+          <div class="con">
+            <h1> experience</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> environment</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> content</h1>
+            <!-- <div class="red-circle"></div> -->
+          </div>
+          <div class="con">
+            <h1> experience</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> environment</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> content</h1>
+            <!-- <div class="red-circle"></div> -->
+          </div>
+          <div class="con">
+            <h1> experience</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> environment</h1>
+            <!-- <div class="red-circle"></div> -->
+            <h1> content</h1>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-us" id="contact-us">
+      <h1>Contact-Us</h1>
+
+      <input class="box" type="text" placeholder="   Your Name">
+
+      <input class="box" type="email" placeholder="    Your E-mail">
+
+      <input class="box" type="text" placeholder="    Your Message ">
+      <br>
+      <button class="submit-btn">Submit</button>
+    </div>
+
+
+    <footer id="contact">
+      <p>© 2025 EcoBuy | Crafted with 💖 for a brighter, greener world.</p>
+    </footer>
+  </main>
+
+
+  <!-- gsap cdn -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- gsap scroll trigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+    integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
